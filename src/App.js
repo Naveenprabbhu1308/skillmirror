@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 const CHALLENGES = [
   {
@@ -265,9 +266,10 @@ Respond ONLY in valid JSON, no markdown, no extra text:
           </div>
         ))}
       </div>
+      <SpeedInsights />
     </div>
   );
-<h1>Hi</h1>
+
   // ── CHALLENGE SCREEN ─────────────────────────────────────────
   if (screen === "challenge") return (
     <div style={styles.app}>
@@ -317,6 +319,7 @@ Respond ONLY in valid JSON, no markdown, no extra text:
         </button>
         {loading && <div style={{ textAlign: "center", color: "#475569", fontSize: "0.85rem", marginTop: 12 }}>Analyzing reasoning patterns, creativity, and domain knowledge...</div>}
       </div>
+      <SpeedInsights />
     </div>
   );
 
@@ -401,6 +404,7 @@ Respond ONLY in valid JSON, no markdown, no extra text:
           🏆 Try Another Challenge
         </button>
       </div>
+      <SpeedInsights />
     </div>
   );
 
