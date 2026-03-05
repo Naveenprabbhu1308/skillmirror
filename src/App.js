@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 const CHALLENGES = [
   {
@@ -228,6 +229,7 @@ Respond ONLY in valid JSON, no markdown, no extra text:
   // ── HOME SCREEN ──────────────────────────────────────────────
   if (screen === "home") return (
     <div style={styles.app}>
+      <Analytics />
       <header style={styles.header}>
         <div style={styles.logo}>Skill<span style={styles.logoAccent}>Mirror</span></div>
         <div style={{ fontSize: "0.85rem", color: "#475569", background: "#0f172a", padding: "6px 14px", borderRadius: 20, border: "1px solid #1e293b" }}>AI Skill Passport Platform</div>
@@ -271,6 +273,7 @@ Respond ONLY in valid JSON, no markdown, no extra text:
   // ── CHALLENGE SCREEN ─────────────────────────────────────────
   if (screen === "challenge") return (
     <div style={styles.app}>
+      <Analytics />
       <header style={styles.header}>
         <div style={styles.logo}>Skill<span style={styles.logoAccent}>Mirror</span></div>
         <button style={{ ...styles.btn, ...styles.btnSecondary, padding: "8px 18px" }} onClick={() => setScreen("home")}>← Back</button>
@@ -323,6 +326,7 @@ Respond ONLY in valid JSON, no markdown, no extra text:
   // ── RESULT SCREEN ────────────────────────────────────────────
   if (screen === "result" && result) return (
     <div style={styles.app}>
+      <Analytics />
       <header style={styles.header}>
         <div style={styles.logo}>Skill<span style={styles.logoAccent}>Mirror</span></div>
         <div style={{ display: "flex", gap: 10 }}>
